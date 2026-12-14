@@ -1,0 +1,6903 @@
+{
+ "files": {
+  "ash.jpg": [
+   [
+    1024,
+    1024
+   ],
+   109794
+  ],
+  "ash_n.jpg": [
+   [
+    1024,
+    1024
+   ],
+   98235
+  ],
+  "ash_r.jpg": [
+   [
+    1024,
+    1024
+   ],
+   128144
+  ],
+  "cement.jpg": [
+   [
+    512,
+    512
+   ],
+   67866
+  ],
+  "cement_n.jpg": [
+   [
+    512,
+    512
+   ],
+   27557
+  ],
+  "cement_r.jpg": [
+   [
+    512,
+    512
+   ],
+   95592
+  ],
+  "leo.png": [
+   [
+    1024,
+    1024
+   ],
+   76293
+  ],
+  "oak.jpg": [
+   [
+    1024,
+    1024
+   ],
+   385678
+  ],
+  "tile.jpg": [
+   [
+    1024,
+    1024
+   ],
+   356080
+  ],
+  "wall.jpg": [
+   [
+    1024,
+    1024
+   ],
+   354146
+  ],
+  "wash.jpg": [
+   [
+    512,
+    512
+   ],
+   44852
+  ],
+  "wash_n.jpg": [
+   [
+    512,
+    512
+   ],
+   31888
+  ],
+  "wash_r.jpg": [
+   [
+    512,
+    512
+   ],
+   65381
+  ],
+  "zinc.jpg": [
+   [
+    512,
+    512
+   ],
+   49530
+  ],
+  "zinc_n.jpg": [
+   [
+    512,
+    512
+   ],
+   25980
+  ],
+  "zinc_r.jpg": [
+   [
+    512,
+    512
+   ],
+   49103
+  ]
+ },
+ "models": [
+  {
+   "model": "Denis.glb",
+   "materials": [
+    {
+     "name": "777876",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59672",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30333a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "5a3e2d",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "62402e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "252633",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "41424a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "171922",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 21
+  },
+  {
+   "model": "EmptyPET.glb",
+   "materials": [],
+   "images": [],
+   "primitives_with_uv": 0
+  },
+  {
+   "model": "Guest03.glb",
+   "materials": [
+    {
+     "name": "c18229",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb592",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ddd0b6",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest04.glb",
+   "materials": [
+    {
+     "name": "445232",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59467",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "5f514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest05.glb",
+   "materials": [
+    {
+     "name": "735485",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c8916e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a38142",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest06.glb",
+   "materials": [
+    {
+     "name": "492d35",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd7856",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "322821",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest07.glb",
+   "materials": [
+    {
+     "name": "d1af88",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "906045",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "221718",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 16
+  },
+  {
+   "model": "Guest08.glb",
+   "materials": [
+    {
+     "name": "4b595c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb592",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "663722",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest09.glb",
+   "materials": [
+    {
+     "name": "23695e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59467",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ac5523",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest10.glb",
+   "materials": [
+    {
+     "name": "942c42",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c8916e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ddd0b6",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "393031",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest11.glb",
+   "materials": [
+    {
+     "name": "325178",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd7856",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "5f514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest12.glb",
+   "materials": [
+    {
+     "name": "c18229",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "906045",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a38142",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest13.glb",
+   "materials": [
+    {
+     "name": "445232",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb592",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "322821",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest14.glb",
+   "materials": [
+    {
+     "name": "735485",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59467",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "221718",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest15.glb",
+   "materials": [
+    {
+     "name": "492d35",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c8916e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "663722",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest16.glb",
+   "materials": [
+    {
+     "name": "d1af88",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd7856",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ac5523",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest17.glb",
+   "materials": [
+    {
+     "name": "4b595c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "906045",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ddd0b6",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest18.glb",
+   "materials": [
+    {
+     "name": "23695e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb592",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "5f514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest19.glb",
+   "materials": [
+    {
+     "name": "942c42",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59467",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a38142",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 16
+  },
+  {
+   "model": "Guest20.glb",
+   "materials": [
+    {
+     "name": "325178",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c8916e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "322821",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest21.glb",
+   "materials": [
+    {
+     "name": "c18229",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd7856",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "221718",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest22.glb",
+   "materials": [
+    {
+     "name": "445232",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "906045",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "663722",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest23.glb",
+   "materials": [
+    {
+     "name": "735485",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb592",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ac5523",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest24.glb",
+   "materials": [
+    {
+     "name": "492d35",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59467",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ddd0b6",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest25.glb",
+   "materials": [
+    {
+     "name": "d1af88",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c8916e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "5f514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest26.glb",
+   "materials": [
+    {
+     "name": "4b595c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd7856",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a38142",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "393031",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 19
+  },
+  {
+   "model": "Guest27.glb",
+   "materials": [
+    {
+     "name": "23695e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "906045",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "322821",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest28.glb",
+   "materials": [
+    {
+     "name": "942c42",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb592",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "221718",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest29.glb",
+   "materials": [
+    {
+     "name": "325178",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59467",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "663722",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest30.glb",
+   "materials": [
+    {
+     "name": "c18229",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c8916e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ac5523",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest31.glb",
+   "materials": [
+    {
+     "name": "445232",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd7856",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ddd0b6",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 16
+  },
+  {
+   "model": "Guest32.glb",
+   "materials": [
+    {
+     "name": "735485",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "906045",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "5f514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest33.glb",
+   "materials": [
+    {
+     "name": "492d35",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb592",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a38142",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest34.glb",
+   "materials": [
+    {
+     "name": "d1af88",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59467",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "322821",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest35.glb",
+   "materials": [
+    {
+     "name": "4b595c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c8916e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "221718",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest36.glb",
+   "materials": [
+    {
+     "name": "23695e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd7856",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "663722",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest37.glb",
+   "materials": [
+    {
+     "name": "942c42",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "906045",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ac5523",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest38.glb",
+   "materials": [
+    {
+     "name": "325178",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb592",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ddd0b6",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest39.glb",
+   "materials": [
+    {
+     "name": "c18229",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59467",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "5f514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest40.glb",
+   "materials": [
+    {
+     "name": "445232",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c8916e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a38142",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest41.glb",
+   "materials": [
+    {
+     "name": "735485",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd7856",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "322821",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest42.glb",
+   "materials": [
+    {
+     "name": "492d35",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "906045",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "221718",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "393031",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 19
+  },
+  {
+   "model": "Guest43.glb",
+   "materials": [
+    {
+     "name": "d1af88",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb592",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "663722",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 16
+  },
+  {
+   "model": "Guest44.glb",
+   "materials": [
+    {
+     "name": "4b595c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59467",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ac5523",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest45.glb",
+   "materials": [
+    {
+     "name": "23695e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c8916e",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ddd0b6",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest46.glb",
+   "materials": [
+    {
+     "name": "942c42",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd7856",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "5f514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "212f37",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest47.glb",
+   "materials": [
+    {
+     "name": "325178",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "906045",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a38142",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "29232a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Guest48.glb",
+   "materials": [
+    {
+     "name": "c18229",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb592",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "322821",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c49a53",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 18
+  },
+  {
+   "model": "Guest49.glb",
+   "materials": [
+    {
+     "name": "445232",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59467",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "221718",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e1c484",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 17
+  },
+  {
+   "model": "Left.glb",
+   "materials": [
+    {
+     "name": "d59672",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "252326",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "555359",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "1b1a1b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb69c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 5
+  },
+  {
+   "model": "Natasha.glb",
+   "materials": [
+    {
+     "name": "leo",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": {
+      "index": 0
+     },
+     "normal": null
+    },
+    {
+     "name": "d59672",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e3bf84",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "785941",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "c6965c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ce9941",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bb915c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "e7b84a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "28252d",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "db7196",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [
+    {
+     "bufferView": 6,
+     "mimeType": "image/png",
+     "name": "leo"
+    }
+   ],
+   "primitives_with_uv": 20
+  },
+  {
+   "model": "Right.glb",
+   "materials": [
+    {
+     "name": "d59672",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "edb69c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 2
+  },
+  {
+   "model": "Sanya.glb",
+   "materials": [
+    {
+     "name": "23344d",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "d59672",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bdb8ae",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "989da4",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "a6514c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "cd7667",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "453326",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "202430",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "303441",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "693f32",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "f1d7bc",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "47605c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "251f21",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "ffffff",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "73503a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "bd775a",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "97554c",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "674535",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "30343b",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    },
+    {
+     "name": "442f26",
+     "roughness": 0.7200000286102295,
+     "metallic": 0,
+     "albedo_texture": null,
+     "normal": null
+    }
+   ],
+   "images": [],
+   "primitives_with_uv": 20
+  }
+ ],
+ "scene_palette_literals": {
+  "scenes/customers/reach.gd": [],
+  "scenes/customers/visitor.gd": [],
+  "scenes/player/counter.gd": [
+   "394442",
+   "ab2720",
+   "b5e3ef1d",
+   "c38260",
+   "cceeff73",
+   "ddffff91",
+   "f9b743",
+   "ffe9a7",
+   "fff1c4",
+   "fff2cc"
+  ],
+  "scenes/shop/dock.gd": [
+   "27241e",
+   "48332a",
+   "b53425",
+   "bb6835",
+   "d99832",
+   "efdbab",
+   "fff2cc"
+  ],
+  "scenes/shop/finish.gd": [
+   "a6514c",
+   "bd775a",
+   "c88f73",
+   "cd7667",
+   "d59672",
+   "edb69c"
+  ],
+  "scenes/shop/interior.gd": [
+   "16253d",
+   "19352f",
+   "1b5545",
+   "1c2927",
+   "1e3934",
+   "1f4139",
+   "203632",
+   "203931",
+   "214037",
+   "22423b",
+   "233934",
+   "262926",
+   "273b39",
+   "284039",
+   "32482a",
+   "343339",
+   "34363c",
+   "43585d",
+   "443729",
+   "45352d",
+   "475969",
+   "493730",
+   "4a3832",
+   "553527",
+   "556330",
+   "55693c",
+   "647484",
+   "687544",
+   "6e803c",
+   "746450",
+   "88964a",
+   "8da5ce",
+   "8e3724",
+   "935421",
+   "952e1e",
+   "977650",
+   "a77650",
+   "a8cbce36",
+   "a94e31",
+   "acc4d7",
+   "acdff818",
+   "b0dce398",
+   "b1d6f11a",
+   "b2793c",
+   "b5d7ff",
+   "ba9351",
+   "bbc0c6",
+   "bd8b52",
+   "bedaff",
+   "c6b998",
+   "c9e6dfaa",
+   "cbecff",
+   "cement",
+   "cfa642",
+   "d39945",
+   "d3ebff",
+   "d5dbdc",
+   "d9d4c2",
+   "ded8cd",
+   "e0d9ce",
+   "e1e3df",
+   "e2b765",
+   "e9b564",
+   "eeeef1",
+   "efe6d5",
+   "f5c2ee",
+   "f9e3bc",
+   "ffa680",
+   "ffbc7c",
+   "ffbe72",
+   "ffc777",
+   "ffcb91",
+   "ffce93",
+   "ffdaaa",
+   "ffdb7c",
+   "ffe7bd",
+   "ffeedd",
+   "fff0bd",
+   "fff1d2",
+   "fff2cc",
+   "oak",
+   "tile",
+   "wall",
+   "wash"
+  ],
+  "scenes/shop/register.gd": [
+   "121110",
+   "192c26",
+   "1e1d1b",
+   "203d42",
+   "207a4c",
+   "242323",
+   "251b13",
+   "282623",
+   "284553",
+   "353432",
+   "353739",
+   "368460",
+   "393631",
+   "40555c",
+   "45534b",
+   "468267",
+   "473a37",
+   "48ad98",
+   "53886c",
+   "5a4935",
+   "686957",
+   "786854",
+   "8a624b",
+   "93908a",
+   "93b9a2",
+   "98b5c7",
+   "a82f36",
+   "afffd9",
+   "b29b6f",
+   "b4a68b",
+   "b78640",
+   "ba4238",
+   "bbc0c6",
+   "bc8d48",
+   "bcb7ac",
+   "bf9a9f",
+   "ce8434",
+   "cf9731",
+   "cfad83",
+   "dfb961",
+   "eee5cf",
+   "ffbd51",
+   "ffcc72",
+   "ffdc99",
+   "fff2cc"
+  ],
+  "scripts/interaction/shop.gd": [
+   "18263b",
+   "20222b",
+   "ffd679",
+   "fff2cc"
+  ],
+  "scripts/interaction/office.gd": [
+   "1b3532",
+   "214037",
+   "262727",
+   "2e3442",
+   "7b8587",
+   "999999",
+   "bbc0c6",
+   "d39945",
+   "fff2cc",
+   "fff5cb"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+extends "res://tests/graphics.gd"
+func run():
+	fresh()
+	game.forced_cash=50000
+	call_guest(0)
+	complete()
+	begin()
+	await frame("received")
+	cash()
+	change([100,100,50])
+	for id in game.register.keys:
+		var point=game.cam.unproject_position(game.register.keys[id][0].global_position)
+		check(is_same(game.register.pick(game.cam,point),id),"sector "+str(id))
+	await frame("cash008",30)
+	check(game.pay.change==25000,"250")
+	click(true,"Сброс")
+	check(not game.pay.change,"reset")
+	click(true,"Карта")
+	await frame("transition",35)
+	for id in ["1","9","5","OK"]:click(true,id)
+	give()
+	check(game.book.card_sales==19500 and game.book.cash_kopecks==500000,"card switch")
+	fresh()
+	game.forced_cash=50000
+	game.book.drawer={500:10}
+	call_guest(0)
+	complete()
+	begin()
+	cash()
+	click(true,1)
+	await frame("empty008")
+	check(not game.register.stacks[1].visible and not game.pay.change,"empty sector")
+	print("CASH VIEW ",dimensions," ",not failed)
+	game.free()
+	quit(int(failed))

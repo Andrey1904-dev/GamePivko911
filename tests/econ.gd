@@ -1,0 +1,25 @@
+extends SceneTree
+const S=preload("res://scripts/domain/stock.gd")
+const Eco=preload("res://scripts/domain/economy.gd")
+func _initialize():
+	var d=preload("res://scripts/save/store.gd").new().initial()
+	assert(d.bank==3550000 and d.cash_kopecks==500000)
+	assert(S.buy(d,1)=="" and S.buy(d,2)=="")
+	assert(d.lots[-1].slot!=d.lots[-2].slot)
+	var id=d.lots[-2].id
+	assert(not S.accept(d,id))
+	Eco.start(d)
+	d.clock+=3600
+	S.events(d)
+	assert(S.accept(d,id) and not S.accept(d,id) and S.place(d,id) and S.connect_keg(d,1))
+	var o=preload("res://scripts/domain/order.gd").new(d,1,0,1,1500)
+	assert(o.price==32000)
+	o.act("take",1)
+	o.act("place",1)
+	o.act("pull",1)
+	for i in 450:o.tick(false)
+	o.act("stop",1)
+	o.act("cap",1)
+	assert(o.cost==19400)
+	print("opening, delivery, PET, costs OK")
+	quit()
